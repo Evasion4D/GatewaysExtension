@@ -1,7 +1,7 @@
 {
 	"FileVersion": 3,
 	"Version": 3,
-	"VersionName": "3.2.3",
+	"VersionName": "3.2.4",
 	"FriendlyName": "GatewaysExtension",
 	"Description": "",
 	"Category": "Modding",
@@ -19,14 +19,14 @@
 		{
 			"Name": "SML",
 			"Enabled": true,
-			"SemVersion": "^3.12.0"
+			"SemVersion": "^3.12.1"
 		},
 		{
 			"Name": "JeanMichelCommonlib",
 			"Enabled": true,
-			"SemVersion": "3.0.2"
+			"SemVersion": "3.0.3"
 		}
 	],
-	"SemVersion": "3.2.3",
-	"GameVersion": ">=517554"
+	"SemVersion": "3.2.4",
+	"GameVersion": ">=520140"
 }
